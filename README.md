@@ -9,7 +9,7 @@ A browser-based digital safety platform that helps students and everyday interne
 ![Vite](https://img.shields.io/badge/Vite-7-646cff)
 ![No backend](https://img.shields.io/badge/backend-none-lightgrey)
 
-> **Live demo:** _add your Embarko link here_
+> **Live demo:** _https://scamsaathi-embarko-static.embarko.app_
 
 ---
 
@@ -112,7 +112,7 @@ Example Markdown once an image exists: `![Home dashboard](docs/screenshots/home.
 Requirements: **Node.js 20.19+ or 22.12+** (22 LTS recommended) and npm.
 
 ```bash
-git clone https://github.com/<your-username>/scamsaathi.git
+git clone https://github.com/<prabhavkumargarg-arch>/scamsaathi.git
 cd scamsaathi
 npm install
 ```
@@ -212,7 +212,6 @@ If you have lost money to fraud in India, call **1930** immediately and report a
 
 | Name | Role | Contact |
 | ---- | ---- | ------- |
-| _[Your name]_ | _Creator and maintainer_ | _[GitHub profile or email]_ |
-| _[Contributor name]_ | _[Role]_ | _[GitHub profile]_ |
+| Prabhav Kumar Garg | Creator and maintainer | prabhavkumarg@gmail.com |
 
-Built for the Embarko Student Challenge. _[Add college / team name if you wish.]_
+Built for the Embarko Student Challenge.
