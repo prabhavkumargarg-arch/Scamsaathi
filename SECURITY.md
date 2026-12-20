@@ -22,7 +22,7 @@ Only the latest version on the `main` branch is supported.
 Please **do not open a public issue** for security problems.
 
 1. Use GitHub's private reporting: open the **Security** tab of this repository and choose **Report a vulnerability** (enable *Private vulnerability reporting* in the repository settings if it is not shown).
-2. If that is unavailable, email **[your-security-email@example.com]** (replace this placeholder) with the subject `SCAMSAATHI security report`.
+2. If that is unavailable, email **[prabhavkumargarg@gmail.com]** (replace this placeholder) with the subject `SCAMSAATHI security report`.
 
 Include a description, steps to reproduce, the affected page, your browser, and the potential impact. Please do not include real personal data, and do not test against sites you do not own.
 
